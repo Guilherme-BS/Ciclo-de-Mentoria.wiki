@@ -7,6 +7,7 @@ Data: 18/01/2021
 - melhorar  declaração de variáveis e funções
 - a ansiedade antes de resolver um problema 
 - manter o horário da Daily
+- nomenclatura dos comitts 
 
 ### Adicionar
 - 
